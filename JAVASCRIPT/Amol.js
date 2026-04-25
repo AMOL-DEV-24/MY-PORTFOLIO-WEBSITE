@@ -222,7 +222,7 @@ function SendEmail() {
        subject : Subject,
         message : Text
     }
-    emailjs.send("service_dc1niem","template_7rgqb6k", params).then(function (res){
+    emailjs.send("service_2404","template_7rgqb6k", params).then(function (res){
         swal({
             icon: "success",
             title : "Email Sent Successfully",
